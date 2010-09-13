@@ -1,1 +1,7 @@
-Welcome to the jquery_jeditable wiki!
+Project:
+
+"http://www.appelsiini.net/projects/jeditable/":http://www.appelsiini.net/projects/jeditable/
+
+Demo:
+
+"http://www.appelsiini.net/projects/jeditable/default.html":http://www.appelsiini.net/projects/jeditable/default.html
