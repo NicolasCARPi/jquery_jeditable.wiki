@@ -1,6 +1,6 @@
 Project:
 
-"http://www.appelsiini.net/projects/jeditable/":http://www.appelsiini.net/projects/jeditable/
+"http://www.appelsiini.net/projects/jeditable":http://www.appelsiini.net/projects/jeditable
 
 Demo:
 
